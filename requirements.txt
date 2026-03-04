@@ -1,0 +1,6 @@
+streamlit
+torch
+torchvision
+tokenizers
+Pillow
+huggingface_hub
